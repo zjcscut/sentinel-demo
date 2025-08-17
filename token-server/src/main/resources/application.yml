@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: token-server
+token:
+  server:
+    nacos-namespace: sentinel
+    nacos-server-addr: localhost:8848
+    nacos-group-id: sentinel_group

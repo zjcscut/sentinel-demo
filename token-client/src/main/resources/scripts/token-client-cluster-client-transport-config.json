@@ -1,0 +1,5 @@
+{
+  "serverHost": "localhost",
+  "serverPort": 18730,
+  "requestTimeout": 20
+}
